@@ -1,3 +1,4 @@
+// Pruebas de detalle con REST y Apollo Client controlados.
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter, Routes, Route } from 'react-router';
@@ -5,6 +6,7 @@ import { useQuery } from '@apollo/client/react';
 import { DetalleEntrenamiento } from '../pages/DetalleEntrenamiento';
 import * as service from '../services/entrenamientosService';
 
+// Mock de Apollo: permite controlar datos, carga y errores sin una red real.
 jest.mock('@apollo/client/react', () => ({
   useQuery: jest.fn(),
 }));

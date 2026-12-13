@@ -1,3 +1,4 @@
+// Pruebas de interfaz de la página de entrenamientos con dependencias REST controladas.
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router';
@@ -28,10 +29,12 @@ const planesMock = [
 
 describe('Página Entrenamientos y NoEncontrado', () => {
   afterEach(() => {
+    // Restaura Mocks y evita que una prueba altere las siguientes.
     jest.restoreAllMocks();
   });
 
   test('lista entrenamientos, filtra por categoría y muestra estado vacío al buscar sin coincidencias', async () => {
+    // Controlar el servicio REST permite validar la interfaz sin llamadas externas.
     jest.spyOn(service, 'obtenerEntrenamientos').mockResolvedValue(planesMock);
     const user = userEvent.setup();
 
@@ -55,6 +58,7 @@ describe('Página Entrenamientos y NoEncontrado', () => {
   });
 
   test('muestra error cuando falla la carga y permite reintentar exitosamente', async () => {
+    // La primera carga falla y la segunda entrega datos mock válidos.
     const spy = jest
       .spyOn(service, 'obtenerEntrenamientos')
       .mockRejectedValueOnce(new Error('Falla de red'))

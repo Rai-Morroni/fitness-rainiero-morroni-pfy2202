@@ -1,5 +1,6 @@
 /* global describe, it, cy, beforeEach */
 
+// Prueba el recorrido real del usuario contra REST y GraphQL simulados.
 describe('UnderFit PFY - Pruebas E2E con MSW (REST + GraphQL)', () => {
   beforeEach(() => {
     cy.visit('/');

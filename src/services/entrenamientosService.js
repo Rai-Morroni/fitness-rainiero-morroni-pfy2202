@@ -1,3 +1,4 @@
+// Capa REST: centraliza las solicitudes HTTP y sus errores comunes.
 import { BASE_URL } from '../utils/baseUrl';
 
 export async function obtenerEntrenamientos() {

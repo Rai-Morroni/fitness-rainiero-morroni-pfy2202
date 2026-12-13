@@ -1,3 +1,4 @@
+// Integración de la SPA con respuestas REST y GraphQL interceptadas por MSW.
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router';
@@ -7,6 +8,7 @@ import { server } from '../mocks/server';
 import { resetearDatosMock } from '../mocks/handlers';
 import App from '../App';
 
+// Activa MSW en las pruebas y restaura los datos mock entre casos.
 beforeAll(() => server.listen({ onUnhandledRequest: 'error' }));
 afterEach(() => {
   server.resetHandlers();

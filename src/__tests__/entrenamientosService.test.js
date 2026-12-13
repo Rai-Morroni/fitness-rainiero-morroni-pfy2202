@@ -1,3 +1,4 @@
+// Pruebas unitarias de los servicios REST y utilidades asociadas.
 import {
   obtenerEntrenamientos,
   obtenerEntrenamientoPorId,
@@ -9,6 +10,7 @@ describe('entrenamientosService (API REST) y utilidades', () => {
   const fetchOriginal = globalThis.fetch;
 
   afterEach(() => {
+    // Evita que un mock de fetch se propague a otra prueba.
     globalThis.fetch = fetchOriginal;
     jest.restoreAllMocks();
   });

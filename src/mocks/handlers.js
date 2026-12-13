@@ -1,3 +1,4 @@
+// MSW simula el backend completo sin modificar los servicios utilizados por la aplicación.
 import { http, HttpResponse, graphql } from 'msw';
 import { entrenamientosIniciales, detallesIniciales } from './data';
 

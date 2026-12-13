@@ -7,6 +7,7 @@ import { BASE_URL } from './utils/baseUrl';
 import './index.css';
 import App from './App.jsx';
 
+// Inicializa el entorno simulado antes de crear la interfaz de React.
 async function iniciarApp() {
   const { worker } = await import('./mocks/browser');
   await worker.start({

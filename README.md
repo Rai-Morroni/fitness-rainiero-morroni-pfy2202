@@ -106,7 +106,7 @@ http://localhost:5173/
 
 5. URL directa del sitio en Despliegue:
 
-    https://rai-morroni.github.io/fitness-rainiero-morroni-pfy2202/
+https://rai-morroni.github.io/fitness-rainiero-morroni-pfy2202/
 
 
 ## Scripts disponibles
@@ -126,7 +126,11 @@ http://localhost:5173/
 
 ## Pruebas
 
-El proyecto cuenta con pruebas unitarias, de integración y end-to-end.
+Los comentarios incluidos en las pruebas explican únicamente el propósito de cada escenario, mock o estado que se valida.
+
+- Jest verifica componentes, servicios REST y utilidades de forma aislada.
+- MSW integra REST y GraphQL con respuestas simuladas dentro de pruebas de integración.
+- Cypress valida recorridos completos desde la interfaz del navegador.
 
 ### Jest
 
@@ -147,7 +151,18 @@ La configuración exige, de forma global, al menos:
 - 90 % de funciones.
 - 90 % de líneas.
 
+Los archivos de prueba de Jest se organizan en la carpeta `__tests__`, en paralelo con los módulos que verifican. Se utilizan extensiones como `.test.js` o `.test.jsx` para identificar pruebas unitarias y de integración.
+
+Cada archivo de prueba incluye:
+
+- **Descripción general** del módulo o componente.
+- **Escenarios** que detallan casos de uso, entradas y salidas esperadas.
+- **Mocks** para simular respuestas de API o estados específicos.
+- **Aserciones** que validan el comportamiento y la interfaz.
+
 ### Cypress
+
+Las pruebas E2E se agrupan en la carpeta `cypress/e2e`. Cada archivo representa un flujo completo de la aplicación, desde la carga inicial hasta la interacción con el usuario y la verificación de resultados.
 
 ```bash
 npm run test:e2e

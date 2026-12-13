@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1797119706732" clover="3.2.0">
-  <project timestamp="1797119706733" name="All files">
+<coverage generated="1797129767075" clover="3.2.0">
+  <project timestamp="1797129767075" name="All files">
     <metrics statements="129" coveredstatements="127" conditionals="124" coveredconditionals="110" methods="52" coveredmethods="52" elements="305" coveredelements="289" complexity="0" loc="129" ncloc="129" packages="8" files="18" classes="18"/>
     <package name="src">
       <metrics statements="1" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
       <file name="App.jsx" path="C:\Users\Rai\Desktop\OneDrive\Nube Duoc\Bimestre 9\Desarrollo Frontend II\fitness-rainiero-morroni-pfy2202\src\App.jsx">
         <metrics statements="1" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
-        <line num="7" count="2" type="stmt"/>
+        <line num="8" count="2" type="stmt"/>
       </file>
     </package>
     <package name="src.components.atoms">
@@ -175,18 +175,18 @@
       </file>
       <file name="entrenamientosService.js" path="C:\Users\Rai\Desktop\OneDrive\Nube Duoc\Bimestre 9\Desarrollo Frontend II\fitness-rainiero-morroni-pfy2202\src\services\entrenamientosService.js">
         <metrics statements="12" coveredstatements="12" conditionals="6" coveredconditionals="6" methods="3" coveredmethods="3"/>
-        <line num="4" count="4" type="stmt"/>
-        <line num="5" count="4" type="cond" truecount="2" falsecount="0"/>
-        <line num="6" count="1" type="stmt"/>
-        <line num="8" count="3" type="stmt"/>
-        <line num="12" count="3" type="stmt"/>
-        <line num="13" count="3" type="cond" truecount="2" falsecount="0"/>
-        <line num="14" count="1" type="stmt"/>
-        <line num="16" count="2" type="stmt"/>
-        <line num="20" count="3" type="stmt"/>
-        <line num="25" count="3" type="cond" truecount="2" falsecount="0"/>
-        <line num="26" count="1" type="stmt"/>
-        <line num="28" count="2" type="stmt"/>
+        <line num="5" count="4" type="stmt"/>
+        <line num="6" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="7" count="1" type="stmt"/>
+        <line num="9" count="3" type="stmt"/>
+        <line num="13" count="3" type="stmt"/>
+        <line num="14" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="15" count="1" type="stmt"/>
+        <line num="17" count="2" type="stmt"/>
+        <line num="21" count="3" type="stmt"/>
+        <line num="26" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="27" count="1" type="stmt"/>
+        <line num="29" count="2" type="stmt"/>
       </file>
       <file name="queries.js" path="C:\Users\Rai\Desktop\OneDrive\Nube Duoc\Bimestre 9\Desarrollo Frontend II\fitness-rainiero-morroni-pfy2202\src\services\queries.js">
         <metrics statements="1" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
